@@ -1,1 +1,0 @@
-Bem vindo a Wiki dos Projetos Python!
